@@ -50,14 +50,17 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0662-maximum-width-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0662-maximum-width-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0662-maximum-width-of-binary-tree) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -66,4 +69,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0662-maximum-width-of-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0662-maximum-width-of-binary-tree) |
 <!---LeetCode Topics End-->
