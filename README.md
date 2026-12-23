@@ -1,0 +1,45 @@
+# 🚀 Data Structures and Algorithms (DSA)
+
+Welcome to my **Data Structures and Algorithms (DSA)** repository! This repository contains my DSA practice solutions, problem-solving approaches, and implementations using **Java**.
+
+My goal is to strengthen my problem-solving skills, improve algorithmic thinking, and prepare for Software Development Engineer (SDE) interviews.
+
+## 📚 Topics Covered
+
+- Arrays and 2D Arrays
+- Strings
+- Searching and Sorting
+- Recursion and Backtracking
+- Linked Lists
+- Stacks and Queues
+- Hashing
+- Binary Trees and Binary Search Trees
+- Heaps and Priority Queues
+- Greedy Algorithms
+- Sliding Window and Two Pointers
+- Graphs (BFS, DFS, Dijkstra, MST, SCC)
+- Dynamic Programming
+- Trie
+- Bit Manipulation
+
+## 💻 Programming Language
+
+- Java ☕
+
+## 🎯 Goals
+
+- Solve coding problems consistently.
+- Develop optimized solutions.
+- Understand time and space complexity.
+- Improve logical thinking and problem-solving abilities.
+- Prepare for technical interviews and SDE opportunities.
+
+## 📈 My Progress
+
+This repository is continuously updated as I solve new problems and explore advanced DSA concepts.
+
+## 🤝 Connect With Me
+
+If you find this repository helpful, feel free to ⭐ star it!
+
+Happy Coding! 🚀
