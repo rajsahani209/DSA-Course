@@ -130,4 +130,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0297-serialize-and-deserialize-binary-tree) |
+## Database
+|  |
+| ------- |
+| [1341-movie-rating](https://github.com/rajsahani209/DSA-Course/tree/master/1341-movie-rating) |
 <!---LeetCode Topics End-->
