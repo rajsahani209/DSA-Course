@@ -51,16 +51,19 @@ Happy Coding! 🚀
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0662-maximum-width-of-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rajsahani209/DSA-Course/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0662-maximum-width-of-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rajsahani209/DSA-Course/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0662-maximum-width-of-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rajsahani209/DSA-Course/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -73,4 +76,9 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0662-maximum-width-of-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0662-maximum-width-of-binary-tree) |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rajsahani209/DSA-Course/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+## Hash Table
+|  |
+| ------- |
+| [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rajsahani209/DSA-Course/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 <!---LeetCode Topics End-->
