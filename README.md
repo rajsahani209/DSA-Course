@@ -158,6 +158,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [1143-longest-common-subsequence](https://github.com/rajsahani209/DSA-Course/tree/master/1143-longest-common-subsequence) |
 ## Design
 |  |
 | ------- |
@@ -186,4 +187,12 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/rajsahani209/DSA-Course/tree/master/0173-binary-search-tree-iterator) |
+## Dynamic Programming
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/rajsahani209/DSA-Course/tree/master/1143-longest-common-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/rajsahani209/DSA-Course/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
