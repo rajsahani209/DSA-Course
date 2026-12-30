@@ -153,6 +153,7 @@ Happy Coding! 🚀
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1043-partition-array-for-maximum-sum](https://github.com/rajsahani209/DSA-Course/tree/master/1043-partition-array-for-maximum-sum) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/rajsahani209/DSA-Course/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -203,6 +204,7 @@ Happy Coding! 🚀
 | [1092-shortest-common-supersequence](https://github.com/rajsahani209/DSA-Course/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/rajsahani209/DSA-Course/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/rajsahani209/DSA-Course/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/rajsahani209/DSA-Course/tree/master/1547-minimum-cost-to-cut-a-stick) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -221,4 +223,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/rajsahani209/DSA-Course/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Sorting
+|  |
+| ------- |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/rajsahani209/DSA-Course/tree/master/1547-minimum-cost-to-cut-a-stick) |
 <!---LeetCode Topics End-->
