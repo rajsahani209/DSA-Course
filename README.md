@@ -176,6 +176,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [1341-movie-rating](https://github.com/rajsahani209/DSA-Course/tree/master/1341-movie-rating) |
+| [1890-the-latest-login-in-2020](https://github.com/rajsahani209/DSA-Course/tree/master/1890-the-latest-login-in-2020) |
 ## Binary Search Tree
 |  |
 | ------- |
