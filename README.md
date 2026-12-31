@@ -228,4 +228,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/rajsahani209/DSA-Course/tree/master/1547-minimum-cost-to-cut-a-stick) |
+## Math
+|  |
+| ------- |
+| [0507-perfect-number](https://github.com/rajsahani209/DSA-Course/tree/master/0507-perfect-number) |
 <!---LeetCode Topics End-->
