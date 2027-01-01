@@ -123,6 +123,7 @@ Happy Coding! 🚀
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/rajsahani209/DSA-Course/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
@@ -160,6 +161,7 @@ Happy Coding! 🚀
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajsahani209/DSA-Course/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0283-move-zeroes) |
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
@@ -175,6 +177,7 @@ Happy Coding! 🚀
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 ## String
 |  |
@@ -251,6 +254,7 @@ Happy Coding! 🚀
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
@@ -305,6 +309,7 @@ Happy Coding! 🚀
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
 ## Merge Sort
 |  |
@@ -318,4 +323,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
