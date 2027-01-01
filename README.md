@@ -123,6 +123,7 @@ Happy Coding! 🚀
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0205-isomorphic-strings](https://github.com/rajsahani209/DSA-Course/tree/master/0205-isomorphic-strings) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/rajsahani209/DSA-Course/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rajsahani209/DSA-Course/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Search
@@ -167,6 +168,7 @@ Happy Coding! 🚀
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rajsahani209/DSA-Course/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/rajsahani209/DSA-Course/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/rajsahani209/DSA-Course/tree/master/0205-isomorphic-strings) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/rajsahani209/DSA-Course/tree/master/0344-reverse-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/rajsahani209/DSA-Course/tree/master/0583-delete-operation-for-two-strings) |
