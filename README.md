@@ -149,6 +149,7 @@ Happy Coding! 🚀
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/rajsahani209/DSA-Course/tree/master/0014-longest-common-prefix) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
@@ -164,6 +165,7 @@ Happy Coding! 🚀
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/rajsahani209/DSA-Course/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/rajsahani209/DSA-Course/tree/master/0125-valid-palindrome) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/rajsahani209/DSA-Course/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/rajsahani209/DSA-Course/tree/master/0344-reverse-string) |
@@ -257,4 +259,8 @@ Happy Coding! 🚀
 | ------- |
 | [0125-valid-palindrome](https://github.com/rajsahani209/DSA-Course/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/rajsahani209/DSA-Course/tree/master/0344-reverse-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/rajsahani209/DSA-Course/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
