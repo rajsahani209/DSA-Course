@@ -125,6 +125,7 @@ Happy Coding! 🚀
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0205-isomorphic-strings](https://github.com/rajsahani209/DSA-Course/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/rajsahani209/DSA-Course/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/rajsahani209/DSA-Course/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
@@ -133,6 +134,7 @@ Happy Coding! 🚀
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/rajsahani209/DSA-Course/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajsahani209/DSA-Course/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Bit Manipulation
 |  |
@@ -161,6 +163,7 @@ Happy Coding! 🚀
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0283-move-zeroes) |
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
+| [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/rajsahani209/DSA-Course/tree/master/0485-max-consecutive-ones) |
 | [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -249,6 +252,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/rajsahani209/DSA-Course/tree/master/1547-minimum-cost-to-cut-a-stick) |
@@ -279,6 +283,7 @@ Happy Coding! 🚀
 | [0125-valid-palindrome](https://github.com/rajsahani209/DSA-Course/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rajsahani209/DSA-Course/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 ## Trie
 |  |
 | ------- |
