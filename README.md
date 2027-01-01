@@ -155,6 +155,7 @@ Happy Coding! 🚀
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
+| [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1043-partition-array-for-maximum-sum](https://github.com/rajsahani209/DSA-Course/tree/master/1043-partition-array-for-maximum-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/rajsahani209/DSA-Course/tree/master/1547-minimum-cost-to-cut-a-stick) |
@@ -164,6 +165,7 @@ Happy Coding! 🚀
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 ## String
 |  |
 | ------- |
@@ -240,6 +242,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/rajsahani209/DSA-Course/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajsahani209/DSA-Course/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Math
@@ -277,12 +280,26 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
