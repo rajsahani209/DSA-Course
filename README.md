@@ -171,6 +171,7 @@ Happy Coding! 🚀
 | [1092-shortest-common-supersequence](https://github.com/rajsahani209/DSA-Course/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/rajsahani209/DSA-Course/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/rajsahani209/DSA-Course/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1903-largest-odd-number-in-string](https://github.com/rajsahani209/DSA-Course/tree/master/1903-largest-odd-number-in-string) |
 ## Design
 |  |
 | ------- |
@@ -237,10 +238,12 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0507-perfect-number](https://github.com/rajsahani209/DSA-Course/tree/master/0507-perfect-number) |
+| [1903-largest-odd-number-in-string](https://github.com/rajsahani209/DSA-Course/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajsahani209/DSA-Course/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1903-largest-odd-number-in-string](https://github.com/rajsahani209/DSA-Course/tree/master/1903-largest-odd-number-in-string) |
 ## Sliding Window
 |  |
 | ------- |
