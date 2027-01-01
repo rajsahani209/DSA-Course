@@ -155,6 +155,7 @@ Happy Coding! 🚀
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
+| [0485-max-consecutive-ones](https://github.com/rajsahani209/DSA-Course/tree/master/0485-max-consecutive-ones) |
 | [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1043-partition-array-for-maximum-sum](https://github.com/rajsahani209/DSA-Course/tree/master/1043-partition-array-for-maximum-sum) |
