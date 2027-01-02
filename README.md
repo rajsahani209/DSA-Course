@@ -121,6 +121,7 @@ Happy Coding! 🚀
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
@@ -161,6 +162,7 @@ Happy Coding! 🚀
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajsahani209/DSA-Course/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rajsahani209/DSA-Course/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/rajsahani209/DSA-Course/tree/master/0118-pascals-triangle) |
@@ -346,4 +348,5 @@ Happy Coding! 🚀
 | ------- |
 | [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rajsahani209/DSA-Course/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
