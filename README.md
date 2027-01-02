@@ -172,6 +172,7 @@ Happy Coding! 🚀
 | [1043-partition-array-for-maximum-sum](https://github.com/rajsahani209/DSA-Course/tree/master/1043-partition-array-for-maximum-sum) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/rajsahani209/DSA-Course/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajsahani209/DSA-Course/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/rajsahani209/DSA-Course/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -288,6 +289,7 @@ Happy Coding! 🚀
 | [0283-move-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rajsahani209/DSA-Course/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/rajsahani209/DSA-Course/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Trie
 |  |
 | ------- |
@@ -327,4 +329,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
+## Simulation
+|  |
+| ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/rajsahani209/DSA-Course/tree/master/2149-rearrange-array-elements-by-sign) |
 <!---LeetCode Topics End-->
