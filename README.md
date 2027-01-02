@@ -161,6 +161,7 @@ Happy Coding! 🚀
 | ------- |
 | [0001-two-sum](https://github.com/rajsahani209/DSA-Course/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/rajsahani209/DSA-Course/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/rajsahani209/DSA-Course/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajsahani209/DSA-Course/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rajsahani209/DSA-Course/tree/master/0054-spiral-matrix) |
@@ -265,6 +266,7 @@ Happy Coding! 🚀
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rajsahani209/DSA-Course/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
@@ -295,6 +297,7 @@ Happy Coding! 🚀
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rajsahani209/DSA-Course/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajsahani209/DSA-Course/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/rajsahani209/DSA-Course/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0283-move-zeroes) |
