@@ -165,6 +165,7 @@ Happy Coding! 🚀
 | [0018-4sum](https://github.com/rajsahani209/DSA-Course/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajsahani209/DSA-Course/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/rajsahani209/DSA-Course/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/rajsahani209/DSA-Course/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/rajsahani209/DSA-Course/tree/master/0075-sort-colors) |
@@ -187,6 +188,7 @@ Happy Coding! 🚀
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/rajsahani209/DSA-Course/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
@@ -238,6 +240,7 @@ Happy Coding! 🚀
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/rajsahani209/DSA-Course/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/rajsahani209/DSA-Course/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rajsahani209/DSA-Course/tree/master/0119-pascals-triangle-ii) |
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
