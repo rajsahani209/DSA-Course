@@ -127,6 +127,7 @@ Happy Coding! 🚀
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/rajsahani209/DSA-Course/tree/master/0205-isomorphic-strings) |
+| [0229-majority-element-ii](https://github.com/rajsahani209/DSA-Course/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
@@ -175,6 +176,7 @@ Happy Coding! 🚀
 | [0118-pascals-triangle](https://github.com/rajsahani209/DSA-Course/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/rajsahani209/DSA-Course/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/rajsahani209/DSA-Course/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0283-move-zeroes) |
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
@@ -276,6 +278,7 @@ Happy Coding! 🚀
 | [0018-4sum](https://github.com/rajsahani209/DSA-Course/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/rajsahani209/DSA-Course/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/rajsahani209/DSA-Course/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
@@ -337,6 +340,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/rajsahani209/DSA-Course/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/rajsahani209/DSA-Course/tree/master/0451-sort-characters-by-frequency) |
 ## Merge Sort
 |  |
@@ -354,6 +358,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/rajsahani209/DSA-Course/tree/master/0229-majority-element-ii) |
 ## Simulation
 |  |
 | ------- |
