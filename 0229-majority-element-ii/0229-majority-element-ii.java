@@ -44,12 +44,12 @@ else{
         }
 
         if(count1 > n/3){
-            list.add(cand1);
-        }
+    list.add(cand1);
+}
 
-        if(count2 > n/3){
-            list.add(cand2);
-        }
+if(count2 > n/3 && cand1 != cand2){
+    list.add(cand2);
+}
 
         return list;
     }
