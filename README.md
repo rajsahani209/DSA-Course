@@ -167,6 +167,7 @@ Happy Coding! 🚀
 | [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rajsahani209/DSA-Course/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/rajsahani209/DSA-Course/tree/master/0075-sort-colors) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/rajsahani209/DSA-Course/tree/master/0118-pascals-triangle) |
@@ -269,6 +270,7 @@ Happy Coding! 🚀
 | ------- |
 | [0015-3sum](https://github.com/rajsahani209/DSA-Course/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/rajsahani209/DSA-Course/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/rajsahani209/DSA-Course/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
@@ -302,6 +304,7 @@ Happy Coding! 🚀
 | [0015-3sum](https://github.com/rajsahani209/DSA-Course/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/rajsahani209/DSA-Course/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajsahani209/DSA-Course/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/rajsahani209/DSA-Course/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/rajsahani209/DSA-Course/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rajsahani209/DSA-Course/tree/master/0344-reverse-string) |
@@ -357,4 +360,12 @@ Happy Coding! 🚀
 | [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rajsahani209/DSA-Course/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/rajsahani209/DSA-Course/tree/master/0073-set-matrix-zeroes) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rajsahani209/DSA-Course/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/rajsahani209/DSA-Course/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
