@@ -139,6 +139,7 @@ Happy Coding! 🚀
 | [0222-count-complete-tree-nodes](https://github.com/rajsahani209/DSA-Course/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
+| [0493-reverse-pairs](https://github.com/rajsahani209/DSA-Course/tree/master/0493-reverse-pairs) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rajsahani209/DSA-Course/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Bit Manipulation
 |  |
@@ -182,6 +183,7 @@ Happy Coding! 🚀
 | [0312-burst-balloons](https://github.com/rajsahani209/DSA-Course/tree/master/0312-burst-balloons) |
 | [0349-intersection-of-two-arrays](https://github.com/rajsahani209/DSA-Course/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/rajsahani209/DSA-Course/tree/master/0485-max-consecutive-ones) |
+| [0493-reverse-pairs](https://github.com/rajsahani209/DSA-Course/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1043-partition-array-for-maximum-sum](https://github.com/rajsahani209/DSA-Course/tree/master/1043-partition-array-for-maximum-sum) |
@@ -195,6 +197,7 @@ Happy Coding! 🚀
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/rajsahani209/DSA-Course/tree/master/0169-majority-element) |
+| [0493-reverse-pairs](https://github.com/rajsahani209/DSA-Course/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 ## String
 |  |
@@ -345,6 +348,7 @@ Happy Coding! 🚀
 ## Merge Sort
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/rajsahani209/DSA-Course/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/rajsahani209/DSA-Course/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -378,4 +382,20 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/rajsahani209/DSA-Course/tree/master/0075-sort-colors) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/rajsahani209/DSA-Course/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/rajsahani209/DSA-Course/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/rajsahani209/DSA-Course/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/rajsahani209/DSA-Course/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
