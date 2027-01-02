@@ -159,6 +159,7 @@ Happy Coding! 🚀
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rajsahani209/DSA-Course/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rajsahani209/DSA-Course/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rajsahani209/DSA-Course/tree/master/0054-spiral-matrix) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/rajsahani209/DSA-Course/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -270,6 +271,7 @@ Happy Coding! 🚀
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/rajsahani209/DSA-Course/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/rajsahani209/DSA-Course/tree/master/0507-perfect-number) |
 | [1903-largest-odd-number-in-string](https://github.com/rajsahani209/DSA-Course/tree/master/1903-largest-odd-number-in-string) |
@@ -342,5 +344,6 @@ Happy Coding! 🚀
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/rajsahani209/DSA-Course/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rajsahani209/DSA-Course/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
